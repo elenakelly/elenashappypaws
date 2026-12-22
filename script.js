@@ -365,3 +365,10 @@ if(track && viewport){
   viewport.addEventListener('mouseleave',()=>isPaused=false);
   moveTo(0,false); startAuto();
 }
+/* Mobile menu */
+(function(){
+  var b=document.getElementById('menuBtn'),l=document.querySelector('.navlinks');
+  if(!b||!l)return;
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});
+  l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.classList.remove('open');}});
+})();

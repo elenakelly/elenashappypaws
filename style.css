@@ -215,3 +215,51 @@ footer{background:var(--ink);color:var(--paper);padding:40px 0 28px;}
 /* ---------- REVEAL ---------- */
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
 .reveal.is-visible{opacity:1;transform:translateY(0);}
+/* ---------- MOBILE & TABLET ---------- */
+html{-webkit-text-size-adjust:100%;}
+img,svg{max-width:100%;}
+body{overflow-x:hidden;}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;margin-left:6px;}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--paper);transition:transform .25s,opacity .2s;}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-btn.open span:nth-child(2){opacity:0;}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+@media(max-width:720px){
+  .nav{flex-wrap:wrap;padding:12px 18px!important;}
+  .menu-btn{display:flex;}
+  .brand{font-size:1rem;}
+  .navlinks{display:none;flex-direction:column;gap:0;width:100%;order:5;padding-top:8px;}
+  .navlinks.open{display:flex;}
+  .navlinks li a{display:block;padding:14px 4px;border-top:1px solid var(--line-light);opacity:1;font-size:1rem;}
+  .nav .nav-cta{margin-left:auto;}
+}
+@media(max-width:900px){
+  section,.gallery-section{padding:60px 0;}
+  .wrap{padding:0 20px;}
+}
+@media(max-width:600px){
+  section,.gallery-section{padding:46px 0;}
+  .wrap{padding:0 16px;}
+  .section-head{margin-bottom:30px;}
+  .hs-item{min-width:50%;border-right:none;border-bottom:1px solid var(--line-light);}
+  .hero-actions a,.hero-actions button{flex:1 1 100%;text-align:center;}
+  .cal-top,.cal-legend,.cal-foot{padding-left:14px;padding-right:14px;}
+  .grid-days{padding:12px 6px 0;font-size:.6rem;}
+  .grid-dates{gap:3px;padding:0 6px 14px;}
+  .date-cell{padding:3px;font-size:.68rem;}
+  .review-flip{height:auto;min-height:300px;}
+  .review-text{-webkit-line-clamp:6;}
+  .review-form-card{padding:20px;}
+  .strip-slide{width:220px;height:200px;}
+  .strip-btn{width:38px;height:38px;}
+  .about-card{padding:20px;font-size:.8rem;}
+  .foot-inner{flex-direction:column;text-align:center;}
+}
+/* stop iOS zooming into form fields; bigger tap targets */
+@media(max-width:900px){
+  input,textarea,select{font-size:16px;}
+  .submit-btn,.nav-cta,.cal-nav button{min-height:44px;}
+  .cal-nav button{width:44px;}
+}
+/* touch devices have no hover */
+@media(hover:none){.nav-cta:hover,.submit-btn:hover{background:revert-layer;}}
