@@ -1,0 +1,8 @@
+/* WINTER THEME - to remove: delete this file, winter.js and the two lines marked WINTER in index.html */
+#snow{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
+.flake{position:absolute;top:-20px;color:#fff;text-shadow:0 0 4px rgba(120,150,180,.7);animation:fall linear infinite;user-select:none}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+body.winter header,body.winter nav{border-bottom:3px solid #fff;box-shadow:0 4px 0 rgba(255,255,255,.7)}
+body.winter .hero,body.winter #hero{background-image:linear-gradient(rgba(235,245,255,.35),rgba(255,255,255,0))}
+.winter-banner{text-align:center;padding:8px 12px;background:#e8f1f8;color:#35566f;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){#snow{display:none}}

@@ -11,6 +11,36 @@
 ================================================================ */
 const REVIEWS = [
   {
+    name: "Bart G.", date: "December 2026", source: "rover",
+    stars: 5, service: "Drop-in Visits", duration: "Drop-in visits",
+    photo: "",
+    text: "Elena is a great sitter. She is very kind and lovely with the pets. She also sends great updates and is thoughtful with her approach to the house and pets. We will definitely use her again!"
+  },
+  {
+    name: "Gui P.", date: "October 2026", source: "rover",
+    stars: 5, service: "Drop-in Visits", duration: "Drop-in visits",
+    photo: "",
+    text: "Elena was very friendly and thoughtful since our first conversation. She took good care of our four cats and sent us detailed updates with pics and videos for every visit. We are happy and grateful and hope to have Elena join our cats again in our next trip."
+  },
+  {
+    name: "Karin T.", date: "October 2026", source: "rover",
+    stars: 5, service: "Drop-in Visits", duration: "Drop-in visits",
+    photo: "",
+    text: "Elena took for the second time care of our two cats. She has been really caring and patient with especially our very shy cat. That makes that she's even not shy at all and at ease. Thanks to Elena's kind way of taking care of her. Elena has been very thoughtful and wonderful with our cats. I am very happy and will definitely ask her again!"
+  },
+  {
+    name: "Irina Ioana C.", date: "September 2026", source: "rover",
+    stars: 5, service: "Drop-in Visits", duration: "Drop-in visits",
+    photo: "",
+    text: "Elena took such amazing care of our two cats, making sure to play with them and hang out on the balcony. We highly recommend her for being so attentive and available—a big thank you! 🐈‍⬛"
+  },
+  {
+    name: "Bianca L.", date: "September 2026", source: "rover",
+    stars: 5, service: "House Sitting", duration: "House sitting",
+    photo: "",
+    text: "Elena is a sweetheart! My cat, Lina, instantly felt comfortable with Elena, and so did I. Would absolutely have her over again to take care of Lina."
+  },
+  {
     name: "Patricia O.", date: "September 2026", source: "rover",
     stars: 5, service: "House Sitting", duration: "House sitting · 1 day",
     photo: "images/pet30.jpg/",
@@ -90,7 +120,7 @@ const RANGES = [
    Change this number when you get new reviews.
    It updates everywhere on the page automatically.
 ================================================================ */
-const REVIEW_COUNT = 19;
+const REVIEW_COUNT = 24;
 
 /* ================================================================
    DO NOT EDIT BELOW THIS LINE
