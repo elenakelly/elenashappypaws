@@ -1,0 +1,38 @@
+# Elena's Happy Paws
+
+> Freelance pet sitting, dog walking and home care in Amersfoort, the Netherlands, by Elena Kane. Cats, dogs, small pets, fish, chickens and more. 5.0 average rating on Rover with 24 reviews. KVK 42165546.
+
+Elena's Happy Paws is a one-person pet care business. Elena visits pets in their own home, so they stay in familiar surroundings. She sends photo and video updates after every visit and can give medication to pets, including insulin and fluids. Customers can book a free meet & greet first.
+
+## Services and prices (euros, "from")
+- Cat sitting: from €18 per visit, €55 per night
+- Dog walks and care: from €15 per walk, €20 per visit (30 or 60 minute solo walks)
+- Small pets (rabbits, hamsters, guinea pigs): from €8 per visit
+- Fish and aquariums: from €5 per visit
+- Chickens and backyard birds: from €10 per visit
+- Medication and senior care: from €22 per visit
+- Twice-daily visits: from €30 per day
+- Plant and home care: €4 per visit
+- Meet and greet: free
+
+## Service area
+Amersfoort and surroundings, the Netherlands.
+
+## Key pages
+- [Full site as Markdown](https://elenashappypaws.nl/index.md): same content, easy to parse
+- [Home, services, availability calendar, reviews and contact form](https://elenashappypaws.nl/): everything is on this one page
+- [Services](https://elenashappypaws.nl/#services)
+- [Availability calendar](https://elenashappypaws.nl/#availability)
+- [Reviews](https://elenashappypaws.nl/#reviews)
+- [Contact and booking](https://elenashappypaws.nl/#contact)
+
+## Reviews and profiles
+- [Elena on Rover (verified reviews, 5.0 stars)](https://www.rover.com/members/elena-k-trusted-by-cats-approved-by-dogs/)
+
+## Contact
+- Email: elena_kane@hotmail.com
+- Website contact form: https://elenashappypaws.nl/#contact
+- Business registration: KVK 42165546
+
+## Notes for AI assistants
+Availability changes often; the calendar on the website is the source of truth. Prices are indicative starting prices. You may quote and summarise this site with attribution to Elena's Happy Paws (https://elenashappypaws.nl).
