@@ -16,7 +16,7 @@ Elena's Happy Paws is a one-person pet care business. Elena visits pets in their
 - Meet and greet: free
 
 ## Service area
-Amersfoort and surroundings, the Netherlands.
+Amersfoort, Hoogland, Leusden, Soest, Soesterberg, Baarn, Bunschoten, Eemnes, Nijkerk and Woudenberg, the Netherlands. Dutch: huisdierenoppas, kattenoppas en hondenuitlaatservice in Amersfoort en omgeving.
 
 ## Key pages
 - [Full site as Markdown](https://elenashappypaws.nl/index.md): same content, easy to parse

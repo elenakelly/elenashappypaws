@@ -27,6 +27,9 @@ Elena has about 5 years of experience, is a cat parent herself (Arya), and works
 | Plant & home care | €4 / visit | Watering, mail, bins, lights and blinds |
 | Meet & greet | Free | First meeting before any booking |
 
+## Service area / Werkgebied
+Amersfoort, Hoogland, Leusden, Soest, Soesterberg, Baarn, Bunschoten, Eemnes, Nijkerk and Woudenberg. Huisdierenoppas, kattenoppas en hondenuitlaatservice in Amersfoort en omgeving.
+
 ## Availability
 The live calendar is at https://elenashappypaws.nl/#availability. Elena is away 21 Dec 2026 – 8 Jan 2027.
 
